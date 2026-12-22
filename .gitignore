@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+.next/
+.next-perf/
+*.tsbuildinfo
+.env*
+!.env.example
+.idea/
+.data/

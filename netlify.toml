@@ -1,0 +1,12 @@
+# Netlify build settings. The Next.js runtime is applied automatically.
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Public values (shown on the site), so the secrets scanner should not fail the build on them.
+  SECRETS_SCAN_OMIT_KEYS = "SMTP_HOST,SMTP_PORT,SMTP_USER,RESERVATION_TO,MAIL_FROM,SITE_URL,SITE_INDEXABLE"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
